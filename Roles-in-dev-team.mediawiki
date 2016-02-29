@@ -1,0 +1,15 @@
+# Scrum master - Max
+- maintain Github site and wiki
+- maintain product/sprint backlog
+- maintain burndown chart
+- chair stand-ups
+- be very upbeat and organized
+
+# HTML and CSS user interface - Bob
+- make the user experience structure nice and look beautiful
+
+# Hero movement in Javascript and artwork - Joe
+- learn about ECMAScript/Javascript v6 classes - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
+- Implement a Hero class
+
+Enemy movement and artwork - Sam
